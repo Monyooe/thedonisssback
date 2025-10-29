@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Examiner - Online Examination System</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+<body>
+<div class="container">
+<header class="header"><div class="brand"><div class="logo">EX</div><div><div style="font-weight:800">Examiner</div><div class="small">Prepare and manage exams</div></div></div><nav class="nav"><a href="index.html" class="btn ghost">Logout</a></nav></header>
+
+
+<main style="margin-top:18px">
+<div class="card">
+<h3 style="margin-top:0">Create exam</h3>
+<form>
+	<label class="small">Exam title</label>
+<input class="input" placeholder="End of semester - Physics">
+<label class="small" style="margin-top:8px">Subject</label>
+<input class="input" placeholder="Physics 201">
+<label class="small" style="margin-top:8px">Add question (sample)</label>
+<textarea class="input" rows="4" placeholder="Type the question here..."></textarea>
+
+
+<div style="margin-top:12px;display:flex;gap:10px">
+<button class="btn primary" type="button">Save question</button>
+<button class="btn ghost" type="button">Preview exam</button>
+</div>
+</form>
+</div>
+<section style="margin-top:18px" class="card">
+<h3 style="margin-top:0">Submissions</h3>
+<table class="table">
+<thead><tr><th>Student</th><th>Exam</th><th>Submitted</th><th>Grade</th><th></th></tr></thead>
+<tbody>
+<tr><td>Monyooe</td><td>Physics - Midterm</td><td>2025-05-10</td><td>Pending</td><td><a class="btn ghost">Grade</a></td></tr>
+<tr><td>Ntate K</td><td>Physics - Midterm</td><td>2025-05-10</td><td>85%</td><td><a class="btn ghost">View</a></td></tr>
+</tbody>
+</table>
+</section>
+</main>
+
+
+<footer class="footer">Examiners can download submissions and release final scores in the production system.</footer>
+</div>
+</body>
+</html>

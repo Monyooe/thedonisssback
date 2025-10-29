@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Administrator - Online Examination System</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+<body>
+<div class="container">
+<header class="header">
+<div class="brand"><div class="logo">ADM</div><div><div style="font-weight:800">Administrator</div><div class="small">Manage the system</div></div></div>
+<nav class="nav"><a href="index.html" class="btn ghost">Logout</a></nav>
+</header>
+<main style="margin-top:18px">
+<section class="grid cols-2">
+<div class="card">
+<h3>Users</h3>
+<table class="table">
+<thead><tr><th>Name</th><th>Role</th><th>Status</th><th></th></tr></thead>
+<tbody>
+<tr><td>Monyooe Moalosi</td><td>Student</td><td><span class="badge green">Active</span></td><td><a class="btn ghost">Edit</a></td></tr>
+<tr><td>Philimone Kasane</td><td>Examiner</td><td><span class="badge green">Active</span></td><td><a class="btn ghost">Edit</a></td></tr>
+<tr><td>Tankisang Bolepo</td><td>Administrator</td><td><span class="badge orange">Pending</span></td><td><a class="btn ghost">Approve</a></td></tr>
+</tbody>
+</table>
+</div>
+<div class="card">
+<h3>Create subject / exam</h3>
+<form>
+<label class="small">Subject name</label>
+<input class="input" placeholder="e.g. Mathematics 101">
+<label class="small" style="margin-top:8px">Exam title</label>
+<input class="input" placeholder="e.g. Midterm - May">
+<label class="small" style="margin-top:8px">Duration (minutes)</label>
+<input class="input" placeholder="60">
+<div style="margin-top:12px"><button class="btn primary" type="button">Create</button></div>
+</form>
+</div>
+</section>
+<section style="margin-top:18px" class="card">
+<h3 style="margin-top:0">System reports</h3>
+<p class="small">Overview: total users, exams scheduled, average scores — shown here as a placeholder.</p>
+<div class="grid cols-3" style="margin-top:12px">
+<div class="card"><div style="font-size:20px;font-weight:800">245</div><div class="small">Registered users</div></div>
+<div class="card"><div style="font-size:20px;font-weight:800">18</div><div class="small">Exams scheduled</div></div>
+<div class="card"><div style="font-size:20px;font-weight:800">72%</div><div class="small">Average pass rate</div></div>
+</div>
+</section>
+
+
+</main>
+
+
+<footer class="footer">THE FUTURE IS BRIGHT.</footer>
+</div>
+</body>
+</html>
